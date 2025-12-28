@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [OrangeHRm Suite Testcases]">
+  <test thread-count="5" name="Test case with valid Inputs(failed)">
+    <classes>
+      <class name="orangehrm.testcases.AdminLoginwithInvalidCredentials">
+        <methods>
+          <include name="CheckAdminLogin"/>
+          <include name="closeApp"/>
+          <include name="launchApp"/>
+        </methods>
+      </class> <!-- orangehrm.testcases.AdminLoginwithInvalidCredentials -->
+    </classes>
+  </test> <!-- Test case with valid Inputs(failed) -->
+</suite> <!-- Failed suite [OrangeHRm Suite Testcases] -->
